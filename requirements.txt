@@ -1,0 +1,9 @@
+streamlit>=1.37,<2
+supabase>=2.6,<3
+requests>=2.32,<3
+feedparser>=6.0,<7
+python-dateutil>=2.9,<3
+pandas>=2.2,<3
+scipy>=1.13,<2
+python-dotenv>=1.0,<2
+pycountry>=24.6,<25
